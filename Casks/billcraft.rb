@@ -13,7 +13,7 @@ cask "billcraft" do
   caveats <<~EOS
     BillCraft is ad-hoc signed, not Apple-notarized.
     If you explicitly trust this release and want to skip the first-launch
-    approval, see https://github.com/EckPhi/billcraft/blob/main/docs/setup.md#macos-installation
+    approval, see https://github.com/EckPhi/homebrew-billcraft#first-launch
     Gatekeeper settings are not changed by this cask.
   EOS
 end
