@@ -1,6 +1,6 @@
 cask "billcraft" do
-  version "2.7.0"
-  sha256 "e64b051b16ccc73139d1d5b0858cd9ba13e04941c8af8a58a35c4dce18a5b05c"
+  version "2.7.1"
+  sha256 "c531eaa11396eaa33e7e971450a3be1cd080f24de2153d996212d6ee1dc1aed6"
 
   url "https://github.com/EckPhi/billcraft/releases/download/v#{version}/BillCraft-macOS-arm64.dmg"
   name "BillCraft"
